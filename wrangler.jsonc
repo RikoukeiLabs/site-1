@@ -1,0 +1,16 @@
+{
+  // cncrsr.com (Concourser) product website, served as Cloudflare Workers static assets in the Rikoukei Labs account.
+  "name": "site-1",
+  "account_id": "21db50868edc2d4f1716afd3ac4e47c8",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  // The bare domain is attached too; the zone's redirect rule sends it to www before this Worker runs, as GitHub Pages did.
+  "routes": [
+    { "pattern": "www.cncrsr.com", "custom_domain": true },
+    { "pattern": "cncrsr.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
+  }
+}
